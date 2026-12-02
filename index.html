@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f1012" />
+  <title>Ghost Labs — Private by Design. Free by Nature.</title>
+  <meta
+    name="description"
+    content="Ghost Labs builds zero-cost, local-first sovereign security software and open-weight cybersecurity AI models — Ghost Canvas, Ghost OS, and the Arsenal AI Suite."
+  />
+  <meta property="og:title" content="Ghost Labs — Private by Design. Free by Nature." />
+  <meta
+    property="og:description"
+    content="Zero-cost public accessibility, local-first sovereignty, and full-stack cybersecurity engineering."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://phanisrikar231-svg.github.io/" />
+  <meta property="og:image" content="https://phanisrikar231-svg.github.io/assets/banner.png" />
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Slim Left Vertical Rail -->
+  <aside class="left-rail" aria-label="Quick navigation rail">
+    <button
+      type="button"
+      class="rail-menu-btn"
+      id="drawerToggleBtn"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="navDrawer"
+    >
+      <span class="menu-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <div class="rail-marker">
+      <span class="rail-page-num" aria-hidden="true">01 / 07</span>
+      <span class="rail-hairline" aria-hidden="true"></span>
+      <a href="./ghost-canvas.html" class="rail-link">Ghost Canvas</a>
+      <a href="./our-vision.html" class="rail-link">Our Vision</a>
+    </div>
+
+    <nav class="rail-links" aria-label="External profiles">
+      <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener" class="rail-link">Medium</a>
+      <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener" class="rail-link">LinkedIn</a>
+      <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener" class="rail-link">Hugging Face</a>
+      <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener" class="rail-link">GitHub</a>
+    </nav>
+  </aside>
+
+  <!-- Slide-Out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site menu" aria-hidden="true">
+    <div class="drawer-top">
+      <a href="./index.html" class="brand-lockup">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs emblem" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation menu">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-content">
+      <div>
+        <p class="drawer-group-label">Directory</p>
+        <ul class="drawer-pages">
+          <li><a href="./index.html" class="drawer-page-link is-active"><span>/01</span> Home</a></li>
+          <li><a href="./ghost-canvas.html" class="drawer-page-link"><span>/02</span> Ghost Canvas</a></li>
+          <li><a href="./ghost-os.html" class="drawer-page-link"><span>/03</span> Ghost OS</a></li>
+          <li><a href="./arsenal.html" class="drawer-page-link"><span>/04</span> Arsenal AI Suite</a></li>
+          <li><a href="./our-vision.html" class="drawer-page-link"><span>/05</span> Our Vision</a></li>
+          <li><a href="./roadmap.html" class="drawer-page-link"><span>/06</span> Roadmap</a></li>
+          <li><a href="./support.html" class="drawer-page-link"><span>/07</span> Support &amp; Channels</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="drawer-group-label">Verified Channels</p>
+        <ul class="drawer-ext-list">
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">
+              <span>Ghost OS Repository</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca" target="_blank" rel="noopener">
+              <span>Arsenal Hugging Face Collection</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">
+              <span>GitHub</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">
+              <span>Medium</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">
+              <span>Ghost Labs LinkedIn</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Shell -->
+  <div class="site-shell">
+    <header class="top-bar">
+      <a href="./index.html" class="brand-lockup" aria-label="Ghost Labs Home">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="./index.html" class="top-nav-link is-active" aria-current="page">Home</a>
+        <a href="./ghost-canvas.html" class="top-nav-link">Ghost Canvas</a>
+        <a href="./ghost-os.html" class="top-nav-link">Ghost OS</a>
+        <a href="./arsenal.html" class="top-nav-link">Arsenal AI</a>
+        <a href="./our-vision.html" class="top-nav-link">Our Vision</a>
+        <a href="./roadmap.html" class="top-nav-link">Roadmap</a>
+        <a href="./support.html" class="top-nav-link">Support</a>
+      </nav>
+    </header>
+
+    <main class="showcase-shell">
+      <!-- Editorial Showcase Hero -->
+      <section class="showcase-hero" aria-labelledby="homeHeadline">
+        <div class="showcase-backdrop" aria-hidden="true">
+          <img src="./assets/banner.png" alt="" class="showcase-bg-banner" />
+          <img src="./assets/logo.png" alt="" class="showcase-bg-logo" />
+          <div class="showcase-vignette"></div>
+        </div>
+
+        <!-- Left Column: /01 Switcher & Subtle Progress -->
+        <div class="showcase-left">
+          <div class="showcase-number" id="showcaseNum">/01</div>
+
+          <div class="showcase-tabs" role="tablist" aria-label="Ghost Labs initiatives">
+            <button
+              type="button"
+              role="tab"
+              aria-selected="true"
+              class="showcase-tab is-active"
+              data-num="/01"
+              data-caption="Four open-weight local models engineered for defensive detection, security auditing, and offline visual synthesis."
+              data-href="./arsenal.html"
+              data-cta="Explore Arsenal Suite"
+            >
+              <span class="showcase-tab-left">
+                <span class="showcase-tab-idx">01</span>
+                <span class="showcase-tab-label">Arsenal Suite</span>
+              </span>
+              <span class="showcase-tab-indicator" aria-hidden="true"></span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="showcase-tab"
+              data-num="/02"
+              data-caption="Disposable, hardware-isolated desktop environment built in Rust with fail-closed network privacy and RAM session shredding."
+              data-href="./ghost-os.html"
+              data-cta="Discover Ghost OS"
+            >
+              <span class="showcase-tab-left">
+                <span class="showcase-tab-idx">02</span>
+                <span class="showcase-tab-label">Ghost OS</span>
+              </span>
+              <span class="showcase-tab-indicator" aria-hidden="true"></span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="showcase-tab"
+              data-num="/03"
+              data-caption="The unified sovereign workspace integrating Ghost OS, all four Arsenal AI models, and our upcoming Cyber Assistant."
+              data-href="./ghost-canvas.html"
+              data-cta="Open Ghost Canvas"
+            >
+              <span class="showcase-tab-left">
+                <span class="showcase-tab-idx">03</span>
+                <span class="showcase-tab-label">Ghost Canvas</span>
+              </span>
+              <span class="showcase-tab-indicator" aria-hidden="true"></span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="showcase-tab"
+              data-num="/04"
+              data-caption="Our mission: security-native software and unrestricted open-weight intelligence built for zero-cost public access and low overhead."
+              data-href="./our-vision.html"
+              data-cta="Read Our Vision"
+            >
+              <span class="showcase-tab-left">
+                <span class="showcase-tab-idx">04</span>
+                <span class="showcase-tab-label">Our Vision</span>
+              </span>
+              <span class="showcase-tab-indicator" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <div class="showcase-progress-group">
+            <div class="showcase-progress-track" aria-hidden="true">
+              <div class="showcase-progress-fill" id="showcaseProgress" style="width: 25%"></div>
+            </div>
+            <p class="showcase-caption" id="showcaseCaption" aria-live="polite">
+              Four open-weight local models engineered for defensive detection, security auditing, and offline visual synthesis.
+            </p>
+            <div>
+              <a href="./arsenal.html" class="text-link" id="showcaseLink">
+                Explore Arsenal Suite <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Editorial Display Headline -->
+        <div class="showcase-right">
+          <p class="eyebrow eyebrow-accent">Sovereign Security &amp; Local Intelligence</p>
+          <h1 id="homeHeadline" class="display-headline">
+            Private by Design.<br />
+            <span class="muted-line">Free by Nature.</span>
+          </h1>
+          <p class="showcase-lead">
+            Ghost Labs builds zero-cost, local-first cybersecurity systems and open-weight AI models.
+            Engineered for public accessibility, verifiable trust, and complete operational sovereignty
+            on your own hardware—with zero telemetry.
+          </p>
+
+          <div class="btn-row">
+            <a href="./ghost-canvas.html" class="btn btn-primary">Explore Ghost Canvas</a>
+            <a href="./arsenal.html" class="btn btn-secondary">Arsenal AI</a>
+            <a href="./our-vision.html" class="btn btn-quiet">Our Vision</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Spacious Bottom Split Bar -->
+      <section class="showcase-bottom-bar" aria-label="Releases and mission overview">
+        <div class="bottom-cell">
+          <div class="cell-head">
+            <h2 class="cell-title">Releases &amp; Updates</h2>
+            <a href="./arsenal.html" class="cell-more">All Models &rarr;</a>
+          </div>
+          <ul class="release-rows">
+            <li>
+              <a href="./arsenal.html#apex-27b" class="release-row-link">
+                <span>Arsenal-Apex-27B</span>
+                <span>27B &middot; Q4_K_M</span>
+              </a>
+            </li>
+            <li>
+              <a href="./arsenal.html#core-12b" class="release-row-link">
+                <span>Arsenal-core-12B</span>
+                <span>12.2B &middot; Q4_K_M</span>
+              </a>
+            </li>
+            <li>
+              <a href="./arsenal.html#edge-4b" class="release-row-link">
+                <span>Arsenal-edge-4B</span>
+                <span>4B &middot; Q4_K_M</span>
+              </a>
+            </li>
+            <li>
+              <a href="./arsenal.html#render" class="release-row-link">
+                <span>Arsenal-render</span>
+                <span>SDXL &middot; FP16</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bottom-cell">
+          <div class="cell-head">
+            <h2 class="cell-title">Our Vision</h2>
+            <a href="./our-vision.html" class="cell-more">Read Manifesto &rarr;</a>
+          </div>
+          <a href="./our-vision.html" class="preview-frame" aria-label="Read Ghost Labs Vision">
+            <img src="./assets/banner.png" alt="Ghost Labs sovereign digital future artwork" />
+            <div class="preview-caption">
+              <span>GHOST LABS // SOVEREIGN STACK</span>
+              <span>2026</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="bottom-cell">
+          <div class="cell-head">
+            <h2 class="cell-title">Ecosystem &amp; Roadmap</h2>
+            <a href="./ghost-canvas.html" class="cell-more">Ghost Canvas &rarr;</a>
+          </div>
+          <ul class="mission-rows">
+            <li class="mission-row has-thumb">
+              <a
+                href="https://github.com/phanisrikar231-svg/ghostos"
+                target="_blank"
+                rel="noopener"
+                class="mission-thumb"
+                aria-label="Ghost OS on GitHub"
+              >
+                <img src="./assets/ghostosimg.jpg" alt="Ghost OS logo" />
+              </a>
+              <div>
+                <strong><a href="./ghost-os.html">Ghost OS</a></strong>
+                <p>Zero-trace disposable desktop hypervisor &amp; security environment.</p>
+              </div>
+              <span class="state-label is-live">Active</span>
+            </li>
+            <li class="mission-row has-thumb">
+              <a href="./arsenal.html" class="mission-thumb" aria-label="Arsenal AI Suite">
+                <img src="./assets/arsenalaiimg.png" alt="Arsenal AI logo" />
+              </a>
+              <div>
+                <strong><a href="./arsenal.html">Arsenal AI Suite</a></strong>
+                <p>Four open-weight cybersecurity &amp; vision models on Hugging Face.</p>
+              </div>
+              <span class="state-label is-live">4 Live</span>
+            </li>
+            <li class="mission-row">
+              <div>
+                <strong><a href="./roadmap.html#phase-3">Ghost Cyber Assistant</a></strong>
+                <p>Lightweight agentic security assistant with custom local API support.</p>
+              </div>
+              <span class="state-label is-upcoming">In Roadmap</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="footer-copy">&copy; <span id="currentYear">2026</span> Ghost Labs &middot; phanisrikar231-svg.github.io</span>
+        <nav class="footer-nav" aria-label="Footer links">
+          <a href="./ghost-canvas.html">Ghost Canvas</a>
+          <a href="./our-vision.html">Our Vision</a>
+          <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">Ghost OS Repo</a>
+          <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener">Hugging Face</a>
+          <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">Medium</a>
+          <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">Ghost Labs LinkedIn</a>
+          <a href="https://www.linkedin.com/in/phani-srikar-a22bb9312/" target="_blank" rel="noopener">Founder LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

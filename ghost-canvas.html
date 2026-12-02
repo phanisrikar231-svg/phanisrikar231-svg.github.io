@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f1012" />
+  <title>Ghost Canvas — Ghost Labs</title>
+  <meta
+    name="description"
+    content="Ghost Canvas by Ghost Labs: the unified sovereign workspace combining Ghost OS, the 4-model Arsenal AI Suite on Hugging Face, and the upcoming Ghost Cyber Assistant."
+  />
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Slim Left Vertical Rail -->
+  <aside class="left-rail" aria-label="Quick navigation rail">
+    <button
+      type="button"
+      class="rail-menu-btn"
+      id="drawerToggleBtn"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="navDrawer"
+    >
+      <span class="menu-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <div class="rail-marker">
+      <span class="rail-page-num" aria-hidden="true">02 / 07</span>
+      <span class="rail-hairline" aria-hidden="true"></span>
+      <a href="./ghost-canvas.html" class="rail-link is-active" aria-current="page">Ghost Canvas</a>
+      <a href="./our-vision.html" class="rail-link">Our Vision</a>
+    </div>
+
+    <nav class="rail-links" aria-label="External profiles">
+      <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener" class="rail-link">Medium</a>
+      <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener" class="rail-link">LinkedIn</a>
+      <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener" class="rail-link">Hugging Face</a>
+      <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener" class="rail-link">GitHub</a>
+    </nav>
+  </aside>
+
+  <!-- Slide-Out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site menu" aria-hidden="true">
+    <div class="drawer-top">
+      <a href="./index.html" class="brand-lockup">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs emblem" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation menu">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-content">
+      <div>
+        <p class="drawer-group-label">Directory</p>
+        <ul class="drawer-pages">
+          <li><a href="./index.html" class="drawer-page-link"><span>/01</span> Home</a></li>
+          <li><a href="./ghost-canvas.html" class="drawer-page-link is-active"><span>/02</span> Ghost Canvas</a></li>
+          <li><a href="./ghost-os.html" class="drawer-page-link"><span>/03</span> Ghost OS</a></li>
+          <li><a href="./arsenal.html" class="drawer-page-link"><span>/04</span> Arsenal AI Suite</a></li>
+          <li><a href="./our-vision.html" class="drawer-page-link"><span>/05</span> Our Vision</a></li>
+          <li><a href="./roadmap.html" class="drawer-page-link"><span>/06</span> Roadmap</a></li>
+          <li><a href="./support.html" class="drawer-page-link"><span>/07</span> Support &amp; Channels</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="drawer-group-label">Verified Channels</p>
+        <ul class="drawer-ext-list">
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">
+              <span>Ghost OS Repository</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca" target="_blank" rel="noopener">
+              <span>Arsenal Hugging Face Collection</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">
+              <span>GitHub</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">
+              <span>Medium</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">
+              <span>Ghost Labs LinkedIn</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Shell -->
+  <div class="site-shell">
+    <header class="top-bar">
+      <a href="./index.html" class="brand-lockup" aria-label="Ghost Labs Home">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="./index.html" class="top-nav-link">Home</a>
+        <a href="./ghost-canvas.html" class="top-nav-link is-active" aria-current="page">Ghost Canvas</a>
+        <a href="./ghost-os.html" class="top-nav-link">Ghost OS</a>
+        <a href="./arsenal.html" class="top-nav-link">Arsenal AI</a>
+        <a href="./our-vision.html" class="top-nav-link">Our Vision</a>
+        <a href="./roadmap.html" class="top-nav-link">Roadmap</a>
+        <a href="./support.html" class="top-nav-link">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="page-wrap">
+        <!-- Editorial Header -->
+        <section class="page-hero" aria-labelledby="pageTitle">
+          <p class="eyebrow eyebrow-accent">/02 &mdash; Sovereign Security Workspace</p>
+          <h1 id="pageTitle" class="page-title">Ghost Canvas</h1>
+          <p class="page-lead">
+            Ghost Canvas is the cohesive operational ecosystem engineered by Ghost Labs—uniting zero-trace
+            system isolation, four open-weight local AI models, and upcoming autonomous security tooling
+            under a single local-first standard.
+          </p>
+          <div class="btn-row">
+            <a href="./arsenal.html" class="btn btn-primary">Explore Arsenal Models</a>
+            <a href="./ghost-os.html" class="btn btn-secondary">Explore Ghost OS</a>
+          </div>
+        </section>
+
+        <!-- Three Ecosystem Pillars -->
+        <section class="page-section" aria-labelledby="pillarsHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Ecosystem Architecture</p>
+              <h2 id="pillarsHeading" class="section-heading">Three Integrated Layers</h2>
+              <p class="section-sub">
+                Each component runs independently on local hardware while interoperating cleanly across
+                research, auditing, and defensive workflows.
+              </p>
+            </div>
+          </div>
+
+          <div class="ecosystem-stack">
+            <!-- Layer 1: Ghost OS -->
+            <article class="ecosystem-card">
+              <a
+                href="https://github.com/phanisrikar231-svg/ghostos"
+                target="_blank"
+                rel="noopener"
+                class="ecosystem-logo-link"
+                aria-label="Open Ghost OS repository on GitHub"
+              >
+                <img src="./assets/ghostosimg.jpg" alt="Ghost OS official logo" />
+              </a>
+
+              <div class="ecosystem-body">
+                <p class="model-tier">Layer 01 &middot; Active Open-Source Release</p>
+                <h3>Ghost OS</h3>
+                <p>
+                  The operating foundation of Ghost Canvas. Built in Rust over hardware-accelerated QEMU
+                  virtualization, Ghost OS launches disposable Debian 13 workspaces backed by volatile RAM
+                  overlays, built-in Tor firewall killswitches, and multi-pass session shredding on exit.
+                </p>
+                <div class="btn-row">
+                  <a href="./ghost-os.html" class="btn btn-primary">Ghost OS Overview</a>
+                  <a
+                    href="https://github.com/phanisrikar231-svg/ghostos"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-quiet"
+                  >GitHub Repository &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Layer 2: Arsenal AI Suite -->
+            <article class="ecosystem-card">
+              <a href="./arsenal.html" class="ecosystem-logo-link" aria-label="Open Arsenal AI Suite page">
+                <img src="./assets/arsenalaiimg.png" alt="Arsenal AI official logo" />
+              </a>
+
+              <div class="ecosystem-body">
+                <p class="model-tier">Layer 02 &middot; 4 Models Live on Hugging Face (dframes44)</p>
+                <h3>Arsenal AI Suite</h3>
+                <p>
+                  Local-first intelligence across reasoning, code auditing, detection engineering, and
+                  visual synthesis—published openly under <strong>dframes44</strong> on Hugging Face with
+                  zero API telemetry.
+                </p>
+
+                <ul class="ecosystem-inline-models" aria-label="Published Arsenal AI models">
+                  <li>
+                    <a href="./arsenal.html#apex-27b" class="text-link">Arsenal-Apex-27B</a>
+                    <span>27B &middot; 16.7 GB GGUF</span>
+                  </li>
+                  <li>
+                    <a href="./arsenal.html#core-12b" class="text-link">Arsenal-core-12B</a>
+                    <span>12.2B &middot; 7.48 GB GGUF</span>
+                  </li>
+                  <li>
+                    <a href="./arsenal.html#edge-4b" class="text-link">Arsenal-edge-4B</a>
+                    <span>4B &middot; 2.50 GB GGUF</span>
+                  </li>
+                  <li>
+                    <a href="./arsenal.html#render" class="text-link">Arsenal-render</a>
+                    <span>SDXL &middot; FP16 Vision</span>
+                  </li>
+                </ul>
+
+                <div class="btn-row">
+                  <a href="./arsenal.html" class="btn btn-primary">Downloads &amp; Ollama CLI</a>
+                  <a
+                    href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-quiet"
+                  >Hugging Face Collection &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Layer 3: Ghost Cyber Assistant -->
+            <article class="ecosystem-card">
+              <div class="ecosystem-logo-box assistant-monogram" aria-hidden="true">
+                <span class="assistant-monogram-code">&gt;_ GCA</span>
+                <span class="assistant-monogram-sub">In Roadmap</span>
+              </div>
+
+              <div class="ecosystem-body">
+                <p class="model-tier is-vision">Layer 03 &middot; In Development / Roadmap (Not Released Yet)</p>
+                <h3>Ghost Cyber Assistant</h3>
+                <p>
+                  An upcoming lightweight agentic security assistant engineered to connect local Arsenal
+                  models and custom OpenAI-compatible or Ollama API endpoints into structured triage,
+                  reconnaissance parsing, and code-auditing workflows. Explicitly in development on the
+                  roadmap—no live download is published yet.
+                </p>
+                <div class="btn-row">
+                  <a href="./roadmap.html#phase-3" class="btn btn-secondary">View Phase 03 Roadmap</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Workflow Integration -->
+        <section class="page-section" aria-labelledby="workflowHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Operational Flow</p>
+              <h2 id="workflowHeading" class="section-heading">Designed to Work Together</h2>
+            </div>
+          </div>
+
+          <div class="capability-grid">
+            <article class="capability-card">
+              <span class="capability-idx">01 // ISOLATE</span>
+              <h3>Boot Clean Environments</h3>
+              <p>
+                Start sensitive investigations or untrusted binary analysis inside a disposable Ghost OS
+                session isolated from your primary host filesystem.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">02 // REASON OFFLINE</span>
+              <h3>Run Open Weights Locally</h3>
+              <p>
+                Execute Arsenal GGUF models on laptops, CLI agents, or workstations through Ollama and
+                llama.cpp without transmitting prompts or source code to external servers.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">03 // VERIFY</span>
+              <h3>Audit Every Trust Boundary</h3>
+              <p>
+                Rely on public source repositories, SHA-256 verified rootfs manifests, and inspectable
+                quantized weights rather than opaque proprietary SaaS claims.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">04 // LEAVE ZERO TRACE</span>
+              <h3>Tear Down Cleanly</h3>
+              <p>
+                Close temporary workspaces with cryptographic RAM shredding and zero persistent telemetry
+                across every Ghost Canvas tool.
+              </p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="footer-copy">&copy; <span id="currentYear">2026</span> Ghost Labs &middot; phanisrikar231-svg.github.io</span>
+        <nav class="footer-nav" aria-label="Footer links">
+          <a href="./our-vision.html">Our Vision</a>
+          <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">Ghost OS Repo</a>
+          <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener">Hugging Face</a>
+          <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">Medium</a>
+          <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">Ghost Labs LinkedIn</a>
+          <a href="https://www.linkedin.com/in/phani-srikar-a22bb9312/" target="_blank" rel="noopener">Founder LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

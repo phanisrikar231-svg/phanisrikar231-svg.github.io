@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f1012" />
+  <title>Arsenal AI Suite — Ghost Labs</title>
+  <meta
+    name="description"
+    content="Arsenal AI Suite by Ghost Labs: Arsenal-Apex-27B, Arsenal-core-12B, Arsenal-edge-4B, and Arsenal-render open-weight models for local cybersecurity engineering."
+  />
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Slim Left Vertical Rail -->
+  <aside class="left-rail" aria-label="Quick navigation rail">
+    <button
+      type="button"
+      class="rail-menu-btn"
+      id="drawerToggleBtn"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="navDrawer"
+    >
+      <span class="menu-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <div class="rail-marker">
+      <span class="rail-page-num" aria-hidden="true">04 / 07</span>
+      <span class="rail-hairline" aria-hidden="true"></span>
+      <a href="./ghost-canvas.html" class="rail-link">Ghost Canvas</a>
+      <a href="./our-vision.html" class="rail-link">Our Vision</a>
+    </div>
+
+    <nav class="rail-links" aria-label="External profiles">
+      <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener" class="rail-link">Medium</a>
+      <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener" class="rail-link">LinkedIn</a>
+      <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener" class="rail-link">Hugging Face</a>
+      <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener" class="rail-link">GitHub</a>
+    </nav>
+  </aside>
+
+  <!-- Slide-Out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site menu" aria-hidden="true">
+    <div class="drawer-top">
+      <a href="./index.html" class="brand-lockup">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs emblem" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation menu">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-content">
+      <div>
+        <p class="drawer-group-label">Directory</p>
+        <ul class="drawer-pages">
+          <li><a href="./index.html" class="drawer-page-link"><span>/01</span> Home</a></li>
+          <li><a href="./ghost-canvas.html" class="drawer-page-link"><span>/02</span> Ghost Canvas</a></li>
+          <li><a href="./ghost-os.html" class="drawer-page-link"><span>/03</span> Ghost OS</a></li>
+          <li><a href="./arsenal.html" class="drawer-page-link is-active"><span>/04</span> Arsenal AI Suite</a></li>
+          <li><a href="./our-vision.html" class="drawer-page-link"><span>/05</span> Our Vision</a></li>
+          <li><a href="./roadmap.html" class="drawer-page-link"><span>/06</span> Roadmap</a></li>
+          <li><a href="./support.html" class="drawer-page-link"><span>/07</span> Support &amp; Channels</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="drawer-group-label">Verified Channels</p>
+        <ul class="drawer-ext-list">
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">
+              <span>Ghost OS Repository</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca" target="_blank" rel="noopener">
+              <span>Arsenal Hugging Face Collection</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">
+              <span>GitHub</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">
+              <span>Medium</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">
+              <span>Ghost Labs LinkedIn</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Shell -->
+  <div class="site-shell">
+    <header class="top-bar">
+      <a href="./index.html" class="brand-lockup" aria-label="Ghost Labs Home">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="./index.html" class="top-nav-link">Home</a>
+        <a href="./ghost-canvas.html" class="top-nav-link">Ghost Canvas</a>
+        <a href="./ghost-os.html" class="top-nav-link">Ghost OS</a>
+        <a href="./arsenal.html" class="top-nav-link is-active" aria-current="page">Arsenal AI</a>
+        <a href="./our-vision.html" class="top-nav-link">Our Vision</a>
+        <a href="./roadmap.html" class="top-nav-link">Roadmap</a>
+        <a href="./support.html" class="top-nav-link">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="page-wrap">
+        <!-- Editorial Split Header with Official Arsenal AI Logo -->
+        <section class="page-hero page-hero-split" aria-labelledby="pageTitle">
+          <div>
+            <p class="eyebrow eyebrow-accent">/04 &mdash; Open-Weight Cybersecurity Intelligence</p>
+            <h1 id="pageTitle" class="page-title">Arsenal AI Suite</h1>
+            <p class="page-lead">
+              Four open-weight models built for defensive detection engineering, cloud &amp; IAM auditing,
+              reverse engineering, authorized security testing, and unfiltered visual synthesis—running locally
+              on your own hardware with zero API telemetry.
+            </p>
+            <div class="btn-row">
+              <a
+                href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary"
+              >
+                <span>Open Hugging Face Collection</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a href="./ghost-canvas.html" class="btn btn-secondary">Ghost Canvas Ecosystem</a>
+            </div>
+          </div>
+
+          <a
+            href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca"
+            target="_blank"
+            rel="noopener"
+            class="product-hero-badge"
+            aria-label="Open Arsenal AI Collection on Hugging Face"
+          >
+            <img src="./assets/arsenalaiimg.png" alt="Arsenal AI official logo" />
+          </a>
+        </section>
+
+        <!-- Four Spacious Model Dossiers -->
+        <section class="page-section" aria-labelledby="modelsHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Live Releases</p>
+              <h2 id="modelsHeading" class="section-heading">Four Tiers of Local Capability</h2>
+            </div>
+          </div>
+
+          <div class="models-grid">
+            <!-- 1. Arsenal-Apex-27B -->
+            <article id="apex-27b" class="model-dossier">
+              <div>
+                <div class="model-head-row">
+                  <div>
+                    <p class="model-tier">Flagship Reasoning &middot; 27B</p>
+                    <h3 class="model-title">Arsenal-Apex-27B</h3>
+                  </div>
+                  <span class="model-emblem">
+                    <img src="./assets/arsenalaiimg.png" alt="Arsenal AI mark" />
+                  </span>
+                </div>
+
+                <p class="model-summary">
+                  Deep multi-step reasoning model designed for vulnerability root-cause analysis, multi-file
+                  source code auditing, and production Sigma/KQL detection engineering.
+                </p>
+                <div class="model-specs-row">
+                  <div class="spec-cell">
+                    <span>Format</span>
+                    <strong>Q4_K_M GGUF</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Size</span>
+                    <strong>16.7 GB</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Hardware</span>
+                    <strong>32GB+ RAM / GPU</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">Ollama CLI</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="ollama run hf.co/dframes44/Arsenal-Apex-27B:Q4_K_M"
+                      aria-label="Copy Ollama command for Arsenal-Apex-27B"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">ollama run hf.co/dframes44/Arsenal-Apex-27B:Q4_K_M</code>
+                </div>
+
+                <div class="btn-row">
+                  <a
+                    href="https://huggingface.co/dframes44/Arsenal-Apex-27B/resolve/main/Arsenal-Apex-27B-Q4_K_M.gguf?download=true"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                  >Direct GGUF &darr;</a>
+                  <a
+                    href="https://huggingface.co/dframes44/Arsenal-Apex-27B"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-quiet"
+                  >Hugging Face &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Arsenal-core-12B -->
+            <article id="core-12b" class="model-dossier">
+              <div>
+                <div class="model-head-row">
+                  <div>
+                    <p class="model-tier">Daily Driver &middot; 12.2B</p>
+                    <h3 class="model-title">Arsenal-core-12B</h3>
+                  </div>
+                  <span class="model-emblem">
+                    <img src="./assets/arsenalaiimg.png" alt="Arsenal AI mark" loading="lazy" />
+                  </span>
+                </div>
+
+                <p class="model-summary">
+                  Balanced speed and analytical precision for everyday AppSec reviews, cloud IAM remediation,
+                  incident triage playbooks, and red/blue team workflows on modern laptops.
+                </p>
+                <div class="model-specs-row">
+                  <div class="spec-cell">
+                    <span>Format</span>
+                    <strong>Q4_K_M GGUF</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Size</span>
+                    <strong>7.48 GB</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Hardware</span>
+                    <strong>16GB RAM Laptops</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">Ollama CLI</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="ollama run hf.co/dframes44/Arsenal-core-12B:Q4_K_M"
+                      aria-label="Copy Ollama command for Arsenal-core-12B"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">ollama run hf.co/dframes44/Arsenal-core-12B:Q4_K_M</code>
+                </div>
+
+                <div class="btn-row">
+                  <a
+                    href="https://huggingface.co/dframes44/Arsenal-core-12B/resolve/main/Arsenal-core-12B-Q4_K_M.gguf?download=true"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                  >Direct GGUF &darr;</a>
+                  <a
+                    href="https://huggingface.co/dframes44/Arsenal-core-12B"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-quiet"
+                  >Hugging Face &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Arsenal-edge-4B -->
+            <article id="edge-4b" class="model-dossier">
+              <div>
+                <div class="model-head-row">
+                  <div>
+                    <p class="model-tier">Lightweight Edge &middot; 4B</p>
+                    <h3 class="model-title">Arsenal-edge-4B</h3>
+                  </div>
+                  <span class="model-emblem">
+                    <img src="./assets/arsenalaiimg.png" alt="Arsenal AI mark" loading="lazy" />
+                  </span>
+                </div>
+
+                <p class="model-summary">
+                  Low-latency compact model tailored for air-gapped field machines, CLI agent tool-calling,
+                  log parsing, and fast YARA or regular-expression synthesis.
+                </p>
+                <div class="model-specs-row">
+                  <div class="spec-cell">
+                    <span>Format</span>
+                    <strong>Q4_K_M GGUF</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Size</span>
+                    <strong>2.50 GB</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Hardware</span>
+                    <strong>8GB RAM / CLI</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">Ollama CLI</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="ollama run hf.co/dframes44/Arsenal-edge-4B:Q4_K_M"
+                      aria-label="Copy Ollama command for Arsenal-edge-4B"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">ollama run hf.co/dframes44/Arsenal-edge-4B:Q4_K_M</code>
+                </div>
+
+                <div class="btn-row">
+                  <a
+                    href="https://huggingface.co/dframes44/Arsenal-edge-4B/resolve/main/Arsenal-edge-4B-Q4_K_M.gguf?download=true"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                  >Direct GGUF &darr;</a>
+                  <a
+                    href="https://huggingface.co/dframes44/Arsenal-edge-4B"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-quiet"
+                  >Hugging Face &nearr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Arsenal-render -->
+            <article id="render" class="model-dossier">
+              <div>
+                <div class="model-head-row">
+                  <div>
+                    <p class="model-tier is-vision">Vision Synthesis &middot; SDXL</p>
+                    <h3 class="model-title">Arsenal-render</h3>
+                  </div>
+                  <span class="model-emblem">
+                    <img src="./assets/arsenalaiimg.png" alt="Arsenal AI mark" loading="lazy" />
+                  </span>
+                </div>
+
+                <p class="model-summary">
+                  Unfiltered SDXL FP16 text-to-image diffusion pipeline built for private offline studio
+                  rendering, threat simulation visuals, and high-resolution concept synthesis.
+                </p>
+                <div class="model-specs-row">
+                  <div class="spec-cell">
+                    <span>Precision</span>
+                    <strong>FP16 Diffusers</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Architecture</span>
+                    <strong>SDXL Pipeline</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Hardware</span>
+                    <strong>8GB+ VRAM GPU</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">Diffusers Model ID</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="dframes44/Arsenal-render"
+                      aria-label="Copy model ID for Arsenal-render"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">dframes44/Arsenal-render</code>
+                </div>
+
+                <div class="btn-row">
+                  <a
+                    href="https://huggingface.co/dframes44/Arsenal-render"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                  >Open on Hugging Face &nearr;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- How to Use Downloaded GGUF Files -->
+        <section id="gguf-guide" class="page-section" aria-labelledby="ggufGuideHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Local Deployment</p>
+              <h2 id="ggufGuideHeading" class="section-heading">How to Use Downloaded GGUF Files</h2>
+              <p class="section-sub">
+                After downloading <code>Arsenal-Apex-27B-Q4_K_M.gguf</code>,
+                <code>Arsenal-core-12B-Q4_K_M.gguf</code>, or <code>Arsenal-edge-4B-Q4_K_M.gguf</code>,
+                load the weights offline with either Ollama or <code>llama.cpp</code>.
+              </p>
+            </div>
+          </div>
+
+          <div class="gguf-guide-grid">
+            <!-- Method A: Ollama Local Modelfile -->
+            <article class="guide-card">
+              <div class="guide-card-head">
+                <p class="eyebrow eyebrow-accent">Method A</p>
+                <h3>Ollama (Local Modelfile)</h3>
+                <p>
+                  Register any downloaded <code>.gguf</code> file into your local Ollama runtime without
+                  re-downloading weights.
+                </p>
+              </div>
+
+              <ol class="guide-steps">
+                <li>Place your downloaded <code>.gguf</code> file in a working folder.</li>
+                <li>Create a file named <code>Modelfile</code> referencing your chosen filename (example shown for <code>Arsenal-core-12B</code>).</li>
+                <li>Import the model with <code>ollama create</code> and start an interactive session with <code>ollama run</code>.</li>
+              </ol>
+
+              <div class="guide-commands">
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">1. Modelfile Contents</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="FROM ./Arsenal-core-12B-Q4_K_M.gguf"
+                      aria-label="Copy Modelfile FROM line"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">FROM ./Arsenal-core-12B-Q4_K_M.gguf</code>
+                </div>
+
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">2. Create Local Model</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="ollama create arsenal-local -f Modelfile"
+                      aria-label="Copy ollama create command"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">ollama create arsenal-local -f Modelfile</code>
+                </div>
+
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">3. Run Offline</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="ollama run arsenal-local"
+                      aria-label="Copy ollama run command"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">ollama run arsenal-local</code>
+                </div>
+              </div>
+            </article>
+
+            <!-- Method B: llama.cpp -->
+            <article class="guide-card">
+              <div class="guide-card-head">
+                <p class="eyebrow eyebrow-accent">Method B</p>
+                <h3>llama.cpp (<code>llama-cli</code> or <code>llama-server</code>)</h3>
+                <p>
+                  Run GGUF weights directly from the command line or expose an offline OpenAI-compatible
+                  HTTP server on localhost.
+                </p>
+              </div>
+
+              <ol class="guide-steps">
+                <li>Open a terminal in the folder containing your <code>.gguf</code> file and built <code>llama.cpp</code> binaries.</li>
+                <li>Swap <code>Arsenal-core-12B-Q4_K_M.gguf</code> with <code>Arsenal-Apex-27B-Q4_K_M.gguf</code> or <code>Arsenal-edge-4B-Q4_K_M.gguf</code> as needed.</li>
+                <li>Use <code>llama-cli</code> for direct prompts or <code>llama-server</code> for local API clients.</li>
+              </ol>
+
+              <div class="guide-commands">
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">Direct CLI Inference</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy='./llama-cli -m Arsenal-core-12B-Q4_K_M.gguf -p "Your prompt"'
+                      aria-label="Copy llama-cli command"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">./llama-cli -m Arsenal-core-12B-Q4_K_M.gguf -p "Your prompt"</code>
+                </div>
+
+                <div class="command-block">
+                  <div class="command-block-top">
+                    <span class="command-label">Local HTTP API Server</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="./llama-server -m Arsenal-core-12B-Q4_K_M.gguf --port 8080"
+                      aria-label="Copy llama-server command"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">./llama-server -m Arsenal-core-12B-Q4_K_M.gguf --port 8080</code>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="guide-note">
+            <strong>Note on Arsenal-render:</strong> <code>Arsenal-render</code> is an SDXL
+            <code>diffusers</code> vision pipeline rather than a <code>.gguf</code> text model. Load it
+            directly via its Hugging Face repository ID (<code>dframes44/Arsenal-render</code>) in
+            Python <code>diffusers</code> or compatible SDXL runners.
+          </div>
+        </section>
+
+        <!-- Clean Specification Matrix -->
+        <section class="page-section" aria-labelledby="matrixHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Reference Matrix</p>
+              <h2 id="matrixHeading" class="section-heading">Hardware &amp; Artifact Comparison</h2>
+            </div>
+          </div>
+
+          <div class="spec-table-wrap">
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th scope="col">Model</th>
+                  <th scope="col">Role</th>
+                  <th scope="col">Precision</th>
+                  <th scope="col">Size</th>
+                  <th scope="col">Hardware</th>
+                  <th scope="col">Repository</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Arsenal-Apex-27B</th>
+                  <td>Flagship 27B</td>
+                  <td><code>Q4_K_M</code> GGUF</td>
+                  <td>16.7 GB</td>
+                  <td>32GB+ RAM / Cloud GPU</td>
+                  <td>
+                    <a href="https://huggingface.co/dframes44/Arsenal-Apex-27B" target="_blank" rel="noopener" class="text-link">
+                      View Repo &nearr;
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Arsenal-core-12B</th>
+                  <td>Daily Driver 12.2B</td>
+                  <td><code>Q4_K_M</code> GGUF</td>
+                  <td>7.48 GB</td>
+                  <td>16GB RAM Laptops</td>
+                  <td>
+                    <a href="https://huggingface.co/dframes44/Arsenal-core-12B" target="_blank" rel="noopener" class="text-link">
+                      View Repo &nearr;
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Arsenal-edge-4B</th>
+                  <td>Lightweight 4B</td>
+                  <td><code>Q4_K_M</code> GGUF</td>
+                  <td>2.50 GB</td>
+                  <td>8GB RAM / CLI Agents</td>
+                  <td>
+                    <a href="https://huggingface.co/dframes44/Arsenal-edge-4B" target="_blank" rel="noopener" class="text-link">
+                      View Repo &nearr;
+                    </a>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Arsenal-render</th>
+                  <td>Unfiltered SDXL Vision</td>
+                  <td><code>FP16</code> Diffusers</td>
+                  <td>Pipeline Weights</td>
+                  <td>8GB+ VRAM</td>
+                  <td>
+                    <a href="https://huggingface.co/dframes44/Arsenal-render" target="_blank" rel="noopener" class="text-link">
+                      View Repo &nearr;
+                    </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="footer-copy">&copy; <span id="currentYear">2026</span> Ghost Labs &middot; phanisrikar231-svg.github.io</span>
+        <nav class="footer-nav" aria-label="Footer links">
+          <a href="./ghost-canvas.html">Ghost Canvas</a>
+          <a href="./our-vision.html">Our Vision</a>
+          <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">Ghost OS Repo</a>
+          <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener">Hugging Face</a>
+          <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">Medium</a>
+          <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">Ghost Labs LinkedIn</a>
+          <a href="https://www.linkedin.com/in/phani-srikar-a22bb9312/" target="_blank" rel="noopener">Founder LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite" hidden>
+    Copied to clipboard
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

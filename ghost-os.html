@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f1012" />
+  <title>Ghost OS — Ghost Labs</title>
+  <meta
+    name="description"
+    content="Ghost OS by Ghost Labs: a disposable, zero-trace desktop security environment built in Rust with hardware virtualization and fail-closed network privacy."
+  />
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Slim Left Vertical Rail -->
+  <aside class="left-rail" aria-label="Quick navigation rail">
+    <button
+      type="button"
+      class="rail-menu-btn"
+      id="drawerToggleBtn"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="navDrawer"
+    >
+      <span class="menu-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <div class="rail-marker">
+      <span class="rail-page-num" aria-hidden="true">03 / 07</span>
+      <span class="rail-hairline" aria-hidden="true"></span>
+      <a href="./ghost-canvas.html" class="rail-link">Ghost Canvas</a>
+      <a href="./our-vision.html" class="rail-link">Our Vision</a>
+    </div>
+
+    <nav class="rail-links" aria-label="External profiles">
+      <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener" class="rail-link">Medium</a>
+      <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener" class="rail-link">LinkedIn</a>
+      <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener" class="rail-link">Hugging Face</a>
+      <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener" class="rail-link">GitHub</a>
+    </nav>
+  </aside>
+
+  <!-- Slide-Out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site menu" aria-hidden="true">
+    <div class="drawer-top">
+      <a href="./index.html" class="brand-lockup">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs emblem" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation menu">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-content">
+      <div>
+        <p class="drawer-group-label">Directory</p>
+        <ul class="drawer-pages">
+          <li><a href="./index.html" class="drawer-page-link"><span>/01</span> Home</a></li>
+          <li><a href="./ghost-canvas.html" class="drawer-page-link"><span>/02</span> Ghost Canvas</a></li>
+          <li><a href="./ghost-os.html" class="drawer-page-link is-active"><span>/03</span> Ghost OS</a></li>
+          <li><a href="./arsenal.html" class="drawer-page-link"><span>/04</span> Arsenal AI Suite</a></li>
+          <li><a href="./our-vision.html" class="drawer-page-link"><span>/05</span> Our Vision</a></li>
+          <li><a href="./roadmap.html" class="drawer-page-link"><span>/06</span> Roadmap</a></li>
+          <li><a href="./support.html" class="drawer-page-link"><span>/07</span> Support &amp; Channels</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="drawer-group-label">Verified Channels</p>
+        <ul class="drawer-ext-list">
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">
+              <span>Ghost OS Repository</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca" target="_blank" rel="noopener">
+              <span>Arsenal Hugging Face Collection</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">
+              <span>GitHub</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">
+              <span>Medium</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">
+              <span>Ghost Labs LinkedIn</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Shell -->
+  <div class="site-shell">
+    <header class="top-bar">
+      <a href="./index.html" class="brand-lockup" aria-label="Ghost Labs Home">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="./index.html" class="top-nav-link">Home</a>
+        <a href="./ghost-canvas.html" class="top-nav-link">Ghost Canvas</a>
+        <a href="./ghost-os.html" class="top-nav-link is-active" aria-current="page">Ghost OS</a>
+        <a href="./arsenal.html" class="top-nav-link">Arsenal AI</a>
+        <a href="./our-vision.html" class="top-nav-link">Our Vision</a>
+        <a href="./roadmap.html" class="top-nav-link">Roadmap</a>
+        <a href="./support.html" class="top-nav-link">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="page-wrap">
+        <!-- Editorial Split Header with Official Ghost OS Logo -->
+        <section class="page-hero page-hero-split" aria-labelledby="pageTitle">
+          <div>
+            <p class="eyebrow eyebrow-accent">/03 &mdash; Operating Environment</p>
+            <h1 id="pageTitle" class="page-title">Ghost OS</h1>
+            <p class="page-lead">
+              A lightweight, zero-trace disposable desktop environment engineered in Rust. Ghost OS boots an
+              isolated Debian 13 workspace inside hardware-accelerated virtualization—enforcing fail-closed
+              network privacy and cryptographic session shredding on exit.
+            </p>
+            <div class="btn-row">
+              <a
+                href="https://github.com/phanisrikar231-svg/ghostos"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary"
+              >
+                <span>View Source on GitHub</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a href="./ghost-canvas.html" class="btn btn-secondary">Ghost Canvas Ecosystem</a>
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/phanisrikar231-svg/ghostos"
+            target="_blank"
+            rel="noopener"
+            class="product-hero-badge"
+            aria-label="Open Ghost OS repository on GitHub"
+          >
+            <img src="./assets/ghostosimg.jpg" alt="Ghost OS official logo" />
+          </a>
+        </section>
+
+        <!-- Architecture Overview -->
+        <section class="page-section" aria-labelledby="archHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Architecture</p>
+              <h2 id="archHeading" class="section-heading">Compartmentalized by Default</h2>
+              <p class="section-sub">
+                Every session boundary is designed to minimize host exposure and eliminate residual disk state.
+              </p>
+            </div>
+          </div>
+
+          <div class="os-overview-grid">
+            <a
+              href="https://github.com/phanisrikar231-svg/ghostos"
+              target="_blank"
+              rel="noopener"
+              class="os-art-panel"
+              aria-label="Inspect Ghost OS source code on GitHub"
+            >
+              <div class="os-art-inner">
+                <img src="./assets/ghostosimg.jpg" alt="Ghost OS terminal and security shield mark" />
+              </div>
+              <div class="os-art-caption">
+                <span>GHOST OS // REPOSITORY</span>
+                <span>github.com/phanisrikar231-svg/ghostos &nearr;</span>
+              </div>
+            </a>
+
+            <ul class="layer-list">
+              <li class="layer-item">
+                <span class="layer-num">01</span>
+                <div>
+                  <h3>Native Rust Hypervisor Launcher</h3>
+                  <p>
+                    Single-binary desktop launcher orchestrating QEMU with Bubblewrap process sandboxing,
+                    automated SHA-256 bundle verification, and one-click session burn controls.
+                  </p>
+                </div>
+              </li>
+              <li class="layer-item">
+                <span class="layer-num">02</span>
+                <div>
+                  <h3>Hardware-Accelerated Virtualization</h3>
+                  <p>
+                    Near-native desktop responsiveness over KVM, WHPX, and HVF with VirGL 3D acceleration and
+                    dynamic display auto-resizing.
+                  </p>
+                </div>
+              </li>
+              <li class="layer-item">
+                <span class="layer-num">03</span>
+                <div>
+                  <h3>Immutable RootFS &amp; RAM Overlay</h3>
+                  <p>
+                    Temporary sessions mount a read-only SquashFS system image paired with volatile RAM-backed
+                    overlays so nothing touches persistent storage.
+                  </p>
+                </div>
+              </li>
+              <li class="layer-item">
+                <span class="layer-num">04</span>
+                <div>
+                  <h3>Fail-Closed Tor &amp; Session Shredding</h3>
+                  <p>
+                    Guest-level Tor routing backed by strict IPv4/IPv6 firewall killswitches, followed by
+                    multi-pass cryptographic shredding when the window closes.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Key Capabilities -->
+        <section class="page-section" aria-labelledby="capHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Capabilities</p>
+              <h2 id="capHeading" class="section-heading">Engineered for High-Trust Workflows</h2>
+            </div>
+          </div>
+
+          <div class="capability-grid">
+            <article class="capability-card">
+              <span class="capability-idx">01 // EPHEMERAL COMPUTING</span>
+              <h3>Zero-Trace Temporary Windows</h3>
+              <p>
+                Launch clean disposable desktops in seconds for untrusted artifacts, research, or sensitive
+                communications. Transient session files are wiped automatically upon termination.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">02 // NETWORK PRIVACY</span>
+              <h3>Dual Network Modes</h3>
+              <p>
+                Choose built-in guest Tor with an enforced kernel firewall killswitch—requiring zero host Tor
+                setup—or switch to high-speed Direct Encrypted DNS (DoH).
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">03 // WORKSTATION READY</span>
+              <h3>Curated Security &amp; Privacy Suite</h3>
+              <p>
+                Ships with a clean dark desktop, hardened Firefox ESR with uBlock Origin, KeePassXC, metadata
+                sanitization utilities, and an integrated Flatpak software catalog.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">04 // VERIFIABLE QUALITY</span>
+              <h3>Automated 8-Gate Security Audit</h3>
+              <p>
+                Every release build is validated against strict static analysis, panic-free Rust checks, binary
+                size budgets, and live headless VM killswitch and clean-exit verification.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Repository Callout -->
+        <section class="page-section" aria-label="Ghost OS source repository">
+          <div class="callout-bar">
+            <div>
+              <p class="eyebrow eyebrow-accent">Open Source</p>
+              <h3>Inspect the Code, Threat Model, and Releases</h3>
+              <p>
+                Explore full build scripts, Linux/Windows/macOS release binaries, and threat boundary
+                documentation on GitHub.
+              </p>
+            </div>
+            <a
+              href="https://github.com/phanisrikar231-svg/ghostos"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >
+              <span>github.com/phanisrikar231-svg/ghostos</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="footer-copy">&copy; <span id="currentYear">2026</span> Ghost Labs &middot; phanisrikar231-svg.github.io</span>
+        <nav class="footer-nav" aria-label="Footer links">
+          <a href="./ghost-canvas.html">Ghost Canvas</a>
+          <a href="./our-vision.html">Our Vision</a>
+          <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">Ghost OS Repo</a>
+          <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener">Hugging Face</a>
+          <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">Medium</a>
+          <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">Ghost Labs LinkedIn</a>
+          <a href="https://www.linkedin.com/in/phani-srikar-a22bb9312/" target="_blank" rel="noopener">Founder LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
