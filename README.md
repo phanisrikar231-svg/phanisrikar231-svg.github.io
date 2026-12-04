@@ -1,6 +1,6 @@
 # Ghost Labs — Official Multi-Page Website (`phanisrikar231-svg.github.io`)
 
-Official static website for **Ghost Labs** — home of **Ghost Canvas**, **Ghost OS**, and the **Arsenal AI Suite** (`Arsenal-Apex-27B`, `Arsenal-core-12B`, `Arsenal-edge-4B`, and `Arsenal-render`).
+Official static website for **Ghost Labs** — home of **Ghost Canvas**, **GhostShield PQC**, **Ghost OS**, and the **Arsenal AI Suite** (`Arsenal-Apex-27B`, `Arsenal-core-12B`, `Arsenal-edge-4B`, and `Arsenal-render`).
 
 Built with **pure HTML5, CSS3, and Vanilla JavaScript** (zero build step, zero external framework dependencies, zero third-party telemetry).
 
@@ -11,22 +11,24 @@ Built with **pure HTML5, CSS3, and Vanilla JavaScript** (zero build step, zero e
 ```text
 ghost-labs-web/
 ├── assets/
-│   ├── arsenalaiimg.png  # Official Arsenal AI emblem
-│   ├── banner.png        # Sovereign showcase banner artwork
-│   ├── ghostosimg.jpg    # Official Ghost OS emblem
-│   ├── logo.png          # Ghost Labs shield & typography artwork
-│   └── qr.jpeg           # Community UPI contribution QR code
-├── .nojekyll             # Serves pure static files directly on GitHub Pages
-├── index.html            # /01 Editorial showcase home & bottom split bar
-├── ghost-canvas.html     # /02 Ghost Canvas ecosystem & integrated workflow
-├── ghost-os.html         # /03 Ghost OS architecture & capabilities
-├── arsenal.html          # /04 Arsenal AI Suite models, GGUF links & Ollama CLI
-├── our-vision.html       # /05 Mission, local-first privacy & open-access tenets
-├── roadmap.html          # /06 3-phase engineering roadmap & Ghost Cyber Assistant
-├── support.html          # /07 Community UPI support & verified channel directory
-├── styles.css            # Calm matte charcoal design system & responsive layout
-├── app.js                # Showcase switcher, slide-out menu & clipboard controller
-└── README.md             # Local preview & GitHub Pages deployment guide
+│   ├── arsenalaiimg.png        # Official Arsenal AI emblem
+│   ├── banner.png              # Sovereign showcase banner artwork
+│   ├── ghostosimg.jpg          # Official Ghost OS emblem
+│   ├── ghostshield-pqc-logo.png # Official GhostShield PQC emblem
+│   ├── logo.png                # Ghost Labs shield & typography artwork
+│   └── qr.jpeg                 # Community UPI contribution QR code
+├── .nojekyll                   # Serves pure static files directly on GitHub Pages
+├── index.html                  # /01 Editorial showcase home, Latest Releases & bottom split bar
+├── ghost-canvas.html           # /02 Ghost Canvas ecosystem & integrated workflow
+├── ghost-os.html               # /03 Ghost OS architecture & capabilities
+├── arsenal.html                # /04 Arsenal AI Suite models, GGUF links & Ollama CLI
+├── our-vision.html             # /05 Mission, local-first privacy & open-access tenets
+├── roadmap.html                # /06 3-phase engineering roadmap & Ghost Cyber Assistant
+├── support.html                # /07 Community UPI support & verified channel directory
+├── releases.js                 # Centralized Latest Releases metadata & fallback URL config
+├── styles.css                  # Calm matte charcoal design system & responsive layout
+├── app.js                      # Showcase switcher, Latest Releases renderer, drawer & clipboard
+└── README.md                   # Local preview & GitHub Pages deployment guide
 ```
 
 ---

@@ -7,7 +7,7 @@
   <title>Ghost Labs — Private by Design. Free by Nature.</title>
   <meta
     name="description"
-    content="Ghost Labs builds zero-cost, local-first sovereign security software and open-weight cybersecurity AI models — Ghost Canvas, Ghost OS, and the Arsenal AI Suite."
+    content="Ghost Labs builds zero-cost, local-first sovereign security software and open-weight cybersecurity AI models — Ghost Canvas, GhostShield PQC, Ghost OS, and the Arsenal AI Suite."
   />
   <meta property="og:title" content="Ghost Labs — Private by Design. Free by Nature." />
   <meta
@@ -40,6 +40,7 @@
     <div class="rail-marker">
       <span class="rail-page-num" aria-hidden="true">01 / 07</span>
       <span class="rail-hairline" aria-hidden="true"></span>
+      <a href="#latest-releases" class="rail-link">Releases</a>
       <a href="./ghost-canvas.html" class="rail-link">Ghost Canvas</a>
       <a href="./our-vision.html" class="rail-link">Our Vision</a>
     </div>
@@ -78,6 +79,27 @@
           <li><a href="./our-vision.html" class="drawer-page-link"><span>/05</span> Our Vision</a></li>
           <li><a href="./roadmap.html" class="drawer-page-link"><span>/06</span> Roadmap</a></li>
           <li><a href="./support.html" class="drawer-page-link"><span>/07</span> Support &amp; Channels</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="drawer-group-label">Latest Releases</p>
+        <ul class="drawer-ext-list" id="drawerReleasesList">
+          <li>
+            <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener noreferrer">
+              <span>GhostShield PQC</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostos/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer">
+              <span>Ghost OS v1.0.1</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca" target="_blank" rel="noopener noreferrer">
+              <span>Arsenal AI Suite</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
         </ul>
       </div>
 
@@ -126,6 +148,7 @@
 
       <nav class="top-nav" aria-label="Main navigation">
         <a href="./index.html" class="top-nav-link is-active" aria-current="page">Home</a>
+        <a href="#latest-releases" class="top-nav-link">Latest Releases</a>
         <a href="./ghost-canvas.html" class="top-nav-link">Ghost Canvas</a>
         <a href="./ghost-os.html" class="top-nav-link">Ghost OS</a>
         <a href="./arsenal.html" class="top-nav-link">Arsenal AI</a>
@@ -206,12 +229,29 @@
               aria-selected="false"
               class="showcase-tab"
               data-num="/04"
+              data-caption="On-device tracker firewall and hybrid NIST ML-KEM-768 / ML-DSA-65 WireGuard split-tunnel app for quantum-ready privacy."
+              data-href="#release-ghostshield-pqc"
+              data-cta="View GhostShield PQC"
+            >
+              <span class="showcase-tab-left">
+                <span class="showcase-tab-idx">04</span>
+                <span class="showcase-tab-label">GhostShield PQC</span>
+              </span>
+              <span class="showcase-tab-indicator" aria-hidden="true"></span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              aria-selected="false"
+              class="showcase-tab"
+              data-num="/05"
               data-caption="Our mission: security-native software and unrestricted open-weight intelligence built for zero-cost public access and low overhead."
               data-href="./our-vision.html"
               data-cta="Read Our Vision"
             >
               <span class="showcase-tab-left">
-                <span class="showcase-tab-idx">04</span>
+                <span class="showcase-tab-idx">05</span>
                 <span class="showcase-tab-label">Our Vision</span>
               </span>
               <span class="showcase-tab-indicator" aria-hidden="true"></span>
@@ -220,7 +260,7 @@
 
           <div class="showcase-progress-group">
             <div class="showcase-progress-track" aria-hidden="true">
-              <div class="showcase-progress-fill" id="showcaseProgress" style="width: 25%"></div>
+              <div class="showcase-progress-fill" id="showcaseProgress" style="width: 20%"></div>
             </div>
             <p class="showcase-caption" id="showcaseCaption" aria-live="polite">
               Four open-weight local models engineered for defensive detection, security auditing, and offline visual synthesis.
@@ -248,8 +288,243 @@
 
           <div class="btn-row">
             <a href="./ghost-canvas.html" class="btn btn-primary">Explore Ghost Canvas</a>
-            <a href="./arsenal.html" class="btn btn-secondary">Arsenal AI</a>
+            <a href="#latest-releases" class="btn btn-secondary">Latest Releases</a>
+            <a href="./arsenal.html" class="btn btn-quiet">Arsenal AI</a>
             <a href="./our-vision.html" class="btn btn-quiet">Our Vision</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest Releases Section (Hydrated from releases.js with Static Fallback) -->
+      <section id="latest-releases" class="latest-releases-section" aria-labelledby="latestReleasesHeading">
+        <div class="latest-releases-inner">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow eyebrow-accent">Latest Releases // Ghost Canvas &amp; Ghost Labs</p>
+              <h2 id="latestReleasesHeading" class="section-heading">Latest Releases</h2>
+              <p class="section-sub">
+                Jump directly to the newest published builds, open-weight model collections, and active
+                post-quantum security releases across the Ghost Labs ecosystem.
+              </p>
+            </div>
+            <a
+              href="https://github.com/phanisrikar231-svg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              All GitHub Releases <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+
+          <nav class="release-jump-nav" id="latestReleasesNav" aria-label="Jump directly to latest project releases">
+            <a
+              href="https://github.com/phanisrikar231-svg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="release-jump-link"
+            >
+              <span>GhostShield PQC v0.1.0</span>
+              <span class="release-jump-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a
+              href="https://github.com/phanisrikar231-svg/ghostos/releases/tag/v1.0.1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="release-jump-link"
+            >
+              <span>Ghost OS v1.0.1</span>
+              <span class="release-jump-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a
+              href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="release-jump-link"
+            >
+              <span>Arsenal AI Suite</span>
+              <span class="release-jump-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+            <a href="./ghost-canvas.html" class="release-jump-link">
+              <span>Ghost Canvas Hub</span>
+              <span class="release-jump-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a
+              href="https://github.com/phanisrikar231-svg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="release-jump-link is-accent"
+            >
+              <span>All GitHub Releases</span>
+              <span class="release-jump-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </nav>
+
+          <div class="releases-grid" id="latestReleasesGrid">
+            <!-- GhostShield PQC -->
+            <article class="release-card" id="release-ghostshield-pqc">
+              <div>
+                <div class="release-card-top">
+                  <a
+                    href="https://github.com/phanisrikar231-svg"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="release-card-logo"
+                    aria-label="Open GhostShield PQC latest release"
+                  >
+                    <img
+                      src="./assets/ghostshield-pqc-logo.png"
+                      alt="GhostShield PQC quantum-ready privacy logo"
+                      loading="lazy"
+                    />
+                  </a>
+                  <div class="release-card-heading">
+                    <p class="release-card-category">Post-Quantum Privacy</p>
+                    <h3 class="release-card-title">GhostShield PQC</h3>
+                    <span class="state-label release-badge is-live">v0.1.0 &middot; Local App &amp; CLI</span>
+                  </div>
+                </div>
+
+                <p class="release-card-summary">
+                  On-device tracker firewall, split-tunnel router, hybrid NIST ML-KEM-768 / ML-DSA-65
+                  WireGuard manager, and Oracle Cloud Always Free Easy Connect generator.
+                </p>
+
+                <div class="release-specs">
+                  <div class="spec-cell">
+                    <span>Standards</span>
+                    <strong>ML-KEM-768 &middot; ML-DSA-65</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Stack</span>
+                    <strong>Shield + Split-Tunnel + CLI</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="btn-row release-card-actions">
+                <a
+                  href="https://github.com/phanisrikar231-svg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>GitHub Releases</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="./ghost-canvas.html#ghostshield-pqc" class="btn btn-quiet">Project Overview</a>
+              </div>
+            </article>
+
+            <!-- Ghost OS -->
+            <article class="release-card" id="release-ghost-os">
+              <div>
+                <div class="release-card-top">
+                  <a
+                    href="https://github.com/phanisrikar231-svg/ghostos/releases/tag/v1.0.1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="release-card-logo"
+                    aria-label="Open Ghost OS latest release"
+                  >
+                    <img
+                      src="./assets/ghostosimg.jpg"
+                      alt="Ghost OS official logo"
+                      loading="lazy"
+                    />
+                  </a>
+                  <div class="release-card-heading">
+                    <p class="release-card-category">Disposable Hypervisor</p>
+                    <h3 class="release-card-title">Ghost OS</h3>
+                    <span class="state-label release-badge is-live">v1.0.1 &middot; Live Release</span>
+                  </div>
+                </div>
+
+                <p class="release-card-summary">
+                  Zero-trace Rust desktop hypervisor booting isolated Debian 13 workspaces over
+                  KVM/WHPX/HVF with built-in Guest Tor killswitch and RAM session shredding.
+                </p>
+
+                <div class="release-specs">
+                  <div class="spec-cell">
+                    <span>Version</span>
+                    <strong>v1.0.1 (SHA-256 Verified)</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Builds</span>
+                    <strong>Linux &middot; Win/macOS Beta</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="btn-row release-card-actions">
+                <a
+                  href="https://github.com/phanisrikar231-svg/ghostos/releases/tag/v1.0.1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Release v1.0.1</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="./ghost-os.html" class="btn btn-quiet">Ghost OS Overview</a>
+              </div>
+            </article>
+
+            <!-- Arsenal AI Suite -->
+            <article class="release-card" id="release-arsenal-ai">
+              <div>
+                <div class="release-card-top">
+                  <a
+                    href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="release-card-logo"
+                    aria-label="Open Arsenal AI Suite latest release"
+                  >
+                    <img
+                      src="./assets/arsenalaiimg.png"
+                      alt="Arsenal AI Suite official logo"
+                      loading="lazy"
+                    />
+                  </a>
+                  <div class="release-card-heading">
+                    <p class="release-card-category">Open-Weight Security AI</p>
+                    <h3 class="release-card-title">Arsenal AI Suite</h3>
+                    <span class="state-label release-badge is-live">4 Models Live &middot; Live on HF</span>
+                  </div>
+                </div>
+
+                <p class="release-card-summary">
+                  Four open-weight cybersecurity &amp; vision models (Apex-27B, Core-12B, Edge-4B Q4_K_M
+                  GGUF, and Arsenal-render SDXL FP16) running locally with zero telemetry.
+                </p>
+
+                <div class="release-specs">
+                  <div class="spec-cell">
+                    <span>Lineup</span>
+                    <strong>27B &middot; 12.2B &middot; 4B &middot; SDXL</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Runtime</span>
+                    <strong>Ollama &middot; llama.cpp &middot; HF</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="btn-row release-card-actions">
+                <a
+                  href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Hugging Face Releases</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="./arsenal.html" class="btn btn-quiet">Downloads &amp; CLI</a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -258,7 +533,7 @@
       <section class="showcase-bottom-bar" aria-label="Releases and mission overview">
         <div class="bottom-cell">
           <div class="cell-head">
-            <h2 class="cell-title">Releases &amp; Updates</h2>
+            <h2 class="cell-title">Arsenal Model Releases</h2>
             <a href="./arsenal.html" class="cell-more">All Models &rarr;</a>
           </div>
           <ul class="release-rows">
@@ -335,6 +610,22 @@
               </div>
               <span class="state-label is-live">4 Live</span>
             </li>
+            <li class="mission-row has-thumb">
+              <a
+                href="https://github.com/phanisrikar231-svg"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mission-thumb"
+                aria-label="GhostShield PQC on GitHub"
+              >
+                <img src="./assets/ghostshield-pqc-logo.png" alt="GhostShield PQC quantum-ready privacy logo" />
+              </a>
+              <div>
+                <strong><a href="#release-ghostshield-pqc">GhostShield PQC</a></strong>
+                <p>Post-quantum ML-KEM / ML-DSA tracker firewall, split router &amp; Oracle Easy Connect.</p>
+              </div>
+              <span class="state-label is-live">v0.1.0</span>
+            </li>
             <li class="mission-row">
               <div>
                 <strong><a href="./roadmap.html#phase-3">Ghost Cyber Assistant</a></strong>
@@ -351,19 +642,21 @@
       <div class="footer-inner">
         <span class="footer-copy">&copy; <span id="currentYear">2026</span> Ghost Labs &middot; phanisrikar231-svg.github.io</span>
         <nav class="footer-nav" aria-label="Footer links">
+          <a href="#latest-releases">Latest Releases</a>
           <a href="./ghost-canvas.html">Ghost Canvas</a>
           <a href="./our-vision.html">Our Vision</a>
-          <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener">Ghost OS Repo</a>
-          <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener">Hugging Face</a>
-          <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener">Medium</a>
-          <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener">Ghost Labs LinkedIn</a>
-          <a href="https://www.linkedin.com/in/phani-srikar-a22bb9312/" target="_blank" rel="noopener">Founder LinkedIn</a>
+          <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener noreferrer">Ghost OS Repo</a>
+          <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+          <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener noreferrer">Medium</a>
+          <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener noreferrer">Ghost Labs LinkedIn</a>
+          <a href="https://www.linkedin.com/in/phani-srikar-a22bb9312/" target="_blank" rel="noopener noreferrer">Founder LinkedIn</a>
         </nav>
       </div>
     </footer>
   </div>
 
+  <script src="./releases.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

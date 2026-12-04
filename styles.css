@@ -738,6 +738,179 @@ main {
   color: var(--text-secondary);
 }
 
+/* Latest Releases Section (index.html) */
+.latest-releases-section {
+  background-color: var(--bg-canvas);
+  border-top: 1px solid var(--border-hairline);
+  padding: clamp(56px, 7vh, 88px) var(--gutter-x);
+  scroll-margin-top: calc(var(--topbar-height) + 12px);
+}
+
+.latest-releases-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.release-jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 34px;
+}
+
+.release-jump-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.release-jump-link:hover {
+  border-color: var(--accent-cyan);
+  color: var(--text-primary);
+  background-color: var(--bg-surface-hover);
+}
+
+.release-jump-link.is-accent {
+  border-color: rgba(168, 85, 247, 0.38);
+  color: var(--text-primary);
+}
+
+.release-jump-link.is-accent:hover {
+  border-color: var(--accent-violet);
+  color: #e9d5ff;
+}
+
+.release-jump-arrow {
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.release-jump-link:hover .release-jump-arrow {
+  color: var(--accent-cyan);
+}
+
+.release-jump-link.is-accent:hover .release-jump-arrow {
+  color: var(--accent-violet);
+}
+
+.releases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.release-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: 30px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  scroll-margin-top: calc(var(--topbar-height) + 20px);
+  transition: border-color 0.22s ease, transform 0.2s ease;
+}
+
+.release-card:hover {
+  border-color: var(--border-emphasis);
+  transform: translateY(-2px);
+}
+
+.release-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.release-card-logo {
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-hairline);
+  background-color: #08090c;
+  flex-shrink: 0;
+  display: block;
+  transition: border-color 0.2s ease;
+}
+
+.release-card-logo:hover {
+  border-color: var(--accent-violet);
+}
+
+.release-card-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.release-card-heading {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.release-card-category {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.release-card-title {
+  margin: 0;
+  font-size: 1.24rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.release-badge {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 2px;
+}
+
+.release-card-summary {
+  margin: 0 0 20px;
+  font-size: 0.89rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.release-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.release-card-actions {
+  gap: 10px;
+}
+
+.release-card-actions .btn {
+  padding: 10px 16px;
+  font-size: 0.82rem;
+}
+
 /* Bottom Split Bar (Reference Bottom Strip) */
 .showcase-bottom-bar {
   background-color: var(--bg-subtle);
@@ -1670,6 +1843,7 @@ a.os-art-panel:hover .os-art-caption span:last-child {
   grid-template-columns: 200px 1fr;
   gap: clamp(28px, 4vw, 52px);
   align-items: center;
+  scroll-margin-top: calc(var(--topbar-height) + 20px);
   transition: border-color 0.2s ease;
 }
 
@@ -1972,7 +2146,8 @@ a.os-art-panel:hover .os-art-caption span:last-child {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .channels-grid {
+  .channels-grid,
+  .releases-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -2053,8 +2228,15 @@ a.os-art-panel:hover .os-art-caption span:last-child {
   .phase-dossier,
   .model-dossier,
   .ecosystem-card,
-  .guide-card {
+  .guide-card,
+  .release-card {
     padding: 30px 26px;
+  }
+}
+
+@media (max-width: 720px) {
+  .releases-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2065,6 +2247,7 @@ a.os-art-panel:hover .os-art-caption span:last-child {
 
   .channels-grid,
   .model-specs-row,
+  .release-specs,
   .ecosystem-inline-models,
   .vision-pillars-grid {
     grid-template-columns: 1fr;
