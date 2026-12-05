@@ -1,7 +1,8 @@
 /* ==========================================================================
    Ghost Labs — Centralized Latest Releases Configuration
    Single source of truth for the front page Latest Releases cards, quick-jump
-   navigation links, OS download links, and slide-out drawer release links.
+   navigation links, Source Code vs. Release buttons, direct OS downloads,
+   and slide-out drawer release links.
 
    To publish a new release or add a new Ghost Canvas / Ghost Labs project,
    update or append a single entry in `items` below. Any entry with an empty
@@ -17,7 +18,7 @@ window.GHOST_LABS_RELEASES = Object.freeze({
       shortName: "GhostShield PQC v0.1.0",
       category: "Post-Quantum Privacy",
       version: "v0.1.0",
-      status: "3-OS Desktop App",
+      status: "Live Release",
       statusVariant: "live",
       summary:
         "Zero-cost privacy firewall and WireGuard split-tunnel desktop app (Linux, Windows, macOS) with hybrid NIST ML-KEM-768 / ML-DSA-65 keys and Oracle Cloud Always Free Easy Connect.",
@@ -28,24 +29,28 @@ window.GHOST_LABS_RELEASES = Object.freeze({
         { label: "Platforms", value: "Linux \u00b7 Windows \u00b7 macOS" }
       ],
       repoUrl: "https://github.com/phanisrikar231-svg/ghostshield-pqc",
-      releaseUrl: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest",
-      releaseLabel: "GitHub Releases",
+      repoLabel: "Source Code (GitHub)",
+      releaseUrl: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/tag/v0.1.0",
+      releaseLabel: "Release v0.1.0",
       downloads: [
         {
           os: "Linux (.deb)",
-          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest/download/GhostShield-PQC-linux-amd64.deb"
+          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-linux-amd64.deb"
+        },
+        {
+          os: "Linux (.AppImage)",
+          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-linux-amd64.AppImage"
         },
         {
           os: "Windows (.exe)",
-          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest/download/GhostShield-PQC-windows-x64-setup.exe"
+          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-windows-x64-setup.exe"
         },
         {
           os: "macOS (.dmg)",
-          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest/download/GhostShield-PQC-macos-universal.dmg"
+          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-macos-universal.dmg"
         }
       ],
-      downloadNote:
-        "Direct installers activate once tag v0.1.0 is published via the GitHub Actions release workflow.",
+      downloadNote: "Verified v0.1.0 installers built for Linux, Windows, and macOS Universal.",
       detailsUrl: "./ghost-canvas.html#ghostshield-pqc",
       detailsLabel: "Project Overview"
     },
@@ -63,10 +68,26 @@ window.GHOST_LABS_RELEASES = Object.freeze({
       logoAlt: "Ghost OS official logo",
       highlights: [
         { label: "Version", value: "v1.0.1 (SHA-256 Verified)" },
-        { label: "Builds", value: "Linux \u00b7 Win/macOS Beta" }
+        { label: "Builds", value: "Linux \u00b7 Windows \u00b7 macOS" }
       ],
+      repoUrl: "https://github.com/phanisrikar231-svg/ghostos",
+      repoLabel: "Source Code (GitHub)",
       releaseUrl: "https://github.com/phanisrikar231-svg/ghostos/releases/tag/v1.0.1",
       releaseLabel: "Release v1.0.1",
+      downloads: [
+        {
+          os: "Linux (x86_64)",
+          url: "https://github.com/phanisrikar231-svg/ghostos/releases/download/v1.0.1/ghostos-linux-x86_64"
+        },
+        {
+          os: "Windows (.exe)",
+          url: "https://github.com/phanisrikar231-svg/ghostos/releases/download/v1.0.1/ghostos-windows-x86_64.exe"
+        },
+        {
+          os: "macOS (Universal)",
+          url: "https://github.com/phanisrikar231-svg/ghostos/releases/download/v1.0.1/ghostos-macos-universal"
+        }
+      ],
       detailsUrl: "./ghost-os.html",
       detailsLabel: "Ghost OS Overview"
     },
@@ -86,6 +107,8 @@ window.GHOST_LABS_RELEASES = Object.freeze({
         { label: "Lineup", value: "27B \u00b7 12.2B \u00b7 4B \u00b7 SDXL" },
         { label: "Runtime", value: "Ollama \u00b7 llama.cpp \u00b7 HF" }
       ],
+      repoUrl: "https://huggingface.co/dframes44",
+      repoLabel: "Model Repos (HF)",
       releaseUrl:
         "https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca",
       releaseLabel: "Hugging Face Releases",

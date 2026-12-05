@@ -415,6 +415,21 @@
         primaryBtn.append(primaryText, primaryArrow);
         actions.appendChild(primaryBtn);
 
+        if (item.repoUrl) {
+          const repoUrl = resolveReleaseUrl(item.repoUrl);
+          const repoBtn = document.createElement("a");
+          repoBtn.className = "btn btn-secondary";
+          applyHref(repoBtn, repoUrl);
+
+          const repoText = document.createElement("span");
+          repoText.textContent = item.repoLabel || "Source Code (GitHub)";
+          const repoArrow = document.createElement("span");
+          repoArrow.setAttribute("aria-hidden", "true");
+          repoArrow.textContent = isExternalUrl(repoUrl) ? "\u2197" : "\u2192";
+          repoBtn.append(repoText, repoArrow);
+          actions.appendChild(repoBtn);
+        }
+
         if (item.detailsUrl) {
           const secondaryBtn = document.createElement("a");
           secondaryBtn.className = "btn btn-quiet";
