@@ -51,8 +51,8 @@ window.GHOST_LABS_RELEASES = Object.freeze({
         }
       ],
       downloadNote: "Verified v0.1.0 installers built for Linux, Windows, and macOS Universal.",
-      detailsUrl: "./ghost-canvas.html#ghostshield-pqc",
-      detailsLabel: "Project Overview"
+      detailsUrl: "./ghostshield-pqc.html",
+      detailsLabel: "GhostShield PQC Overview"
     },
     {
       id: "ghost-os",

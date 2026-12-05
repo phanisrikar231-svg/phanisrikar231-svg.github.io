@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f1012" />
+  <title>GhostShield PQC — Ghost Labs</title>
+  <meta
+    name="description"
+    content="GhostShield PQC by Ghost Labs: zero-cost cross-platform privacy firewall and WireGuard split-tunnel desktop app (Linux, Windows, macOS) with hybrid NIST FIPS 203 ML-KEM-768, FIPS 204 ML-DSA-65, and Oracle Cloud Always Free Easy Connect."
+  />
+  <meta property="og:title" content="GhostShield PQC — Quantum-Ready Privacy by Ghost Labs" />
+  <meta
+    property="og:description"
+    content="On-device tracker & ad firewall, encrypted DoH, per-app/per-domain split tunneling, hybrid ML-KEM-768 + X25519 WireGuard, and Oracle Cloud Always Free setup."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://phanisrikar231-svg.github.io/ghostshield-pqc.html" />
+  <meta property="og:image" content="https://phanisrikar231-svg.github.io/assets/ghostshield-pqc-logo.png" />
+  <link rel="icon" type="image/png" href="./assets/logo.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Slim Left Vertical Rail -->
+  <aside class="left-rail" aria-label="Quick navigation rail">
+    <button
+      type="button"
+      class="rail-menu-btn"
+      id="drawerToggleBtn"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="navDrawer"
+    >
+      <span class="menu-icon" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <div class="rail-marker">
+      <span class="rail-page-num" aria-hidden="true">PQC // 08</span>
+      <span class="rail-hairline" aria-hidden="true"></span>
+      <a href="#downloads" class="rail-link">Downloads</a>
+      <a href="./ghost-canvas.html" class="rail-link">Ghost Canvas</a>
+      <a href="./our-vision.html" class="rail-link">Our Vision</a>
+    </div>
+
+    <nav class="rail-links" aria-label="External profiles">
+      <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener" class="rail-link">Medium</a>
+      <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener" class="rail-link">LinkedIn</a>
+      <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener" class="rail-link">Hugging Face</a>
+      <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener" class="rail-link">GitHub</a>
+    </nav>
+  </aside>
+
+  <!-- Slide-Out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site menu" aria-hidden="true">
+    <div class="drawer-top">
+      <a href="./index.html" class="brand-lockup">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs emblem" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+      <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation menu">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-content">
+      <div>
+        <p class="drawer-group-label">Directory</p>
+        <ul class="drawer-pages">
+          <li><a href="./index.html" class="drawer-page-link"><span>/01</span> Home</a></li>
+          <li><a href="./ghost-canvas.html" class="drawer-page-link"><span>/02</span> Ghost Canvas</a></li>
+          <li><a href="./ghost-os.html" class="drawer-page-link"><span>/03</span> Ghost OS</a></li>
+          <li><a href="./arsenal.html" class="drawer-page-link"><span>/04</span> Arsenal AI Suite</a></li>
+          <li><a href="./ghostshield-pqc.html" class="drawer-page-link is-active"><span>/05</span> GhostShield PQC</a></li>
+          <li><a href="./our-vision.html" class="drawer-page-link"><span>/06</span> Our Vision</a></li>
+          <li><a href="./roadmap.html" class="drawer-page-link"><span>/07</span> Roadmap</a></li>
+          <li><a href="./support.html" class="drawer-page-link"><span>/08</span> Support &amp; Channels</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="drawer-group-label">Latest Releases</p>
+        <ul class="drawer-ext-list" id="drawerReleasesList">
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">
+              <span>GhostShield PQC v0.1.0</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostos/releases/tag/v1.0.1" target="_blank" rel="noopener noreferrer">
+              <span>Ghost OS v1.0.1</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca" target="_blank" rel="noopener noreferrer">
+              <span>Arsenal AI Suite</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="drawer-group-label">Verified Channels</p>
+        <ul class="drawer-ext-list">
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostshield-pqc" target="_blank" rel="noopener noreferrer">
+              <span>GhostShield PQC Repository</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener noreferrer">
+              <span>Ghost OS Repository</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://huggingface.co/collections/dframes44/arsenal-ghost-labs-6b1005d3354f9f66e47c05ca" target="_blank" rel="noopener noreferrer">
+              <span>Arsenal Hugging Face Collection</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener noreferrer">
+              <span>Medium</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener noreferrer">
+              <span>Ghost Labs LinkedIn</span><span aria-hidden="true">&nearr;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Shell -->
+  <div class="site-shell">
+    <header class="top-bar">
+      <a href="./index.html" class="brand-lockup" aria-label="Ghost Labs Home">
+        <span class="brand-mark-box">
+          <img src="./assets/logo.png" alt="Ghost Labs" class="brand-mark-img" />
+        </span>
+        <span class="brand-name">GHOST LABS</span>
+      </a>
+
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="./index.html" class="top-nav-link">Home</a>
+        <a href="./index.html#latest-releases" class="top-nav-link">Latest Releases</a>
+        <a href="./ghost-canvas.html" class="top-nav-link">Ghost Canvas</a>
+        <a href="./ghost-os.html" class="top-nav-link">Ghost OS</a>
+        <a href="./arsenal.html" class="top-nav-link">Arsenal AI</a>
+        <a href="./our-vision.html" class="top-nav-link">Our Vision</a>
+        <a href="./roadmap.html" class="top-nav-link">Roadmap</a>
+        <a href="./support.html" class="top-nav-link">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="page-wrap">
+        <!-- Editorial Split Header with Official GhostShield PQC Logo -->
+        <section class="page-hero page-hero-split" aria-labelledby="pageTitle">
+          <div>
+            <p class="eyebrow eyebrow-accent">Post-Quantum Privacy &mdash; Ghost Canvas Layer 03</p>
+            <h1 id="pageTitle" class="page-title">GhostShield PQC</h1>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px;">
+              <span class="state-label is-live">v0.1.0 &middot; Live Release</span>
+              <span class="state-label">Linux &middot; Windows &middot; macOS</span>
+              <span class="state-label">FIPS 203 ML-KEM-768 &middot; FIPS 204 ML-DSA-65</span>
+            </div>
+            <p class="page-lead">
+              A zero-cost, consumer-first desktop privacy firewall and hybrid post-quantum WireGuard split-tunnel
+              application. Block hidden trackers and ads locally, route sensitive apps around VPN blocks, and pair
+              with your own free Oracle Cloud exit server using pure-Rust NIST post-quantum cryptography—with zero
+              telemetry or subscription lock-in.
+            </p>
+            <div class="btn-row">
+              <a href="#downloads" class="btn btn-primary">
+                <span>Download v0.1.0</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <a
+                href="https://github.com/phanisrikar231-svg/ghostshield-pqc"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <span>Source Code (GitHub)</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a
+                href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/tag/v0.1.0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-quiet"
+              >
+                <span>Releases Page</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/phanisrikar231-svg/ghostshield-pqc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="product-hero-badge"
+            aria-label="Open GhostShield PQC repository on GitHub"
+          >
+            <img src="./assets/ghostshield-pqc-logo.png" alt="GhostShield PQC quantum-ready privacy logo" />
+          </a>
+        </section>
+
+        <!-- Direct Downloads for Linux, Windows, and macOS -->
+        <section id="downloads" class="page-section" aria-labelledby="downloadsHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow eyebrow-accent">Direct Installers // v0.1.0</p>
+              <h2 id="downloadsHeading" class="section-heading">Download for Linux, Windows &amp; macOS</h2>
+              <p class="section-sub">
+                Built natively via GitHub Actions for all three desktop operating systems. Every link below points
+                directly to verified <code>v0.1.0</code> assets on GitHub Releases.
+              </p>
+            </div>
+            <a
+              href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/tag/v0.1.0"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              All Release Assets <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+
+          <div class="releases-grid">
+            <!-- Linux -->
+            <article class="release-card" id="download-linux">
+              <div>
+                <div class="release-card-heading" style="margin-bottom: 14px;">
+                  <p class="release-card-category">Linux &middot; x86_64</p>
+                  <h3 class="release-card-title">Linux Desktop</h3>
+                  <span class="state-label release-badge is-live">v0.1.0 &middot; Native WireGuard &amp; nftables</span>
+                </div>
+                <p class="release-card-summary">
+                  Direct integration with <code>wireguard-tools</code> (<code>wg</code> / <code>wg-quick</code>),
+                  <code>nftables</code> DNS-leak blocking, <code>resolvectl</code>, and <code>pkexec</code>
+                  permission prompts.
+                </p>
+
+                <div class="release-specs">
+                  <div class="spec-cell">
+                    <span>Ubuntu / Debian</span>
+                    <strong>.deb &middot; 4.35 MiB</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Portable</span>
+                    <strong>.AppImage &middot; 79.1 MiB</strong>
+                  </div>
+                </div>
+
+                <div class="command-block" style="margin-top: 16px;">
+                  <div class="command-block-top">
+                    <span class="command-label">Ubuntu / Debian Install</span>
+                    <button
+                      type="button"
+                      class="copy-btn"
+                      data-copy="sudo apt install ./GhostShield-PQC-linux-amd64.deb"
+                      aria-label="Copy apt install command for Linux .deb"
+                    >Copy</button>
+                  </div>
+                  <code class="command-code">sudo apt install ./GhostShield-PQC-linux-amd64.deb</code>
+                </div>
+              </div>
+
+              <div class="btn-row release-card-actions">
+                <a
+                  href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-linux-amd64.deb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Download .deb</span>
+                  <span aria-hidden="true">&darr;</span>
+                </a>
+                <a
+                  href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-linux-amd64.AppImage"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-quiet"
+                >
+                  <span>.AppImage</span>
+                  <span aria-hidden="true">&darr;</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Windows -->
+            <article class="release-card" id="download-windows">
+              <div>
+                <div class="release-card-heading" style="margin-bottom: 14px;">
+                  <p class="release-card-category">Windows &middot; x64</p>
+                  <h3 class="release-card-title">Windows Desktop</h3>
+                  <span class="state-label release-badge is-live">v0.1.0 &middot; NSIS &amp; MSI</span>
+                </div>
+                <p class="release-card-summary">
+                  Detects WireGuard for Windows, checks live tunnel service status, inspects Windows DNS via
+                  <code>netsh</code>, and stages ready-to-import <code>wg0.conf</code> files in
+                  <code>%APPDATA%\GhostShieldPQC</code>.
+                </p>
+
+                <div class="release-specs">
+                  <div class="spec-cell">
+                    <span>Recommended</span>
+                    <strong>.exe &middot; 3.59 MiB</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Enterprise / MSI</span>
+                    <strong>.msi &middot; 4.57 MiB</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="btn-row release-card-actions">
+                <a
+                  href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-windows-x64-setup.exe"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Download .exe</span>
+                  <span aria-hidden="true">&darr;</span>
+                </a>
+                <a
+                  href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-windows-x64.msi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-quiet"
+                >
+                  <span>.msi Package</span>
+                  <span aria-hidden="true">&darr;</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- macOS -->
+            <article class="release-card" id="download-macos">
+              <div>
+                <div class="release-card-heading" style="margin-bottom: 14px;">
+                  <p class="release-card-category">macOS &middot; Universal</p>
+                  <h3 class="release-card-title">macOS Desktop</h3>
+                  <span class="state-label release-badge is-live">v0.1.0 &middot; Apple Silicon &amp; Intel</span>
+                </div>
+                <p class="release-card-summary">
+                  Single Universal binary for Apple Silicon (M1–M4) and Intel Macs. Detects the official WireGuard
+                  macOS app or Homebrew <code>wg-quick</code>, checks macOS DNS via <code>scutil</code>, and exports
+                  <code>0600</code> tunnel configs cleanly.
+                </p>
+
+                <div class="release-specs">
+                  <div class="spec-cell">
+                    <span>Universal Disk Image</span>
+                    <strong>.dmg &middot; 10.7 MiB</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span>Compatibility</span>
+                    <strong>macOS 10.15+</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="btn-row release-card-actions">
+                <a
+                  href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/download/v0.1.0/GhostShield-PQC-macos-universal.dmg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary"
+                >
+                  <span>Download .dmg</span>
+                  <span aria-hidden="true">&darr;</span>
+                </a>
+                <a
+                  href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/tag/v0.1.0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-quiet"
+                >
+                  <span>Release Notes</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Product Architecture & Core Capabilities -->
+        <section class="page-section" aria-labelledby="archHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Core Architecture</p>
+              <h2 id="archHeading" class="section-heading">Simple on the Surface. Post-Quantum Underneath.</h2>
+              <p class="section-sub">
+                Everyday users see one power button and three clear controls. All cryptography, firewall rules,
+                and server provisioning remain inspectable inside the collapsed Advanced &amp; Server Setup drawer.
+              </p>
+            </div>
+          </div>
+
+          <div class="capability-grid">
+            <article class="capability-card">
+              <span class="capability-idx">01 // SHIELD MODE</span>
+              <h3>Local Tracker Firewall &amp; Encrypted DNS</h3>
+              <p>
+                Blocks hidden ad networks, behavioral trackers, spyware beacons, and OS/app telemetry right on your
+                device. Pairs with encrypted DNS-over-HTTPS (Cloudflare PQC, Quad9, Mullvad Adblock, or RethinkDNS)
+                and optional Linux <code>nftables</code> rules to stop plaintext port-53 DNS leaks.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">02 // QUANTUM-SAFE TUNNEL</span>
+              <h3>WireGuard + NIST FIPS 203 &amp; FIPS 204</h3>
+              <p>
+                Enhances WireGuard's fast <code>ChaCha20-Poly1305</code> tunnel with pure-Rust hybrid
+                <strong>X25519 + NIST FIPS 203 ML-KEM-768</strong> key exchange (deriving rotating 256-bit
+                <code>PresharedKey</code> values via <code>HKDF-SHA256</code>) and <strong>NIST FIPS 204 ML-DSA-65</strong>
+                signed <code>pqvpn://</code> server pairing.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">03 // SPLIT TUNNELING</span>
+              <h3>Per-App &amp; Per-Domain Bypass</h3>
+              <p>
+                Add banking websites, streaming services, online games, or local network apps (such as
+                <code>bank.example.com</code> or <code>steam</code>) to connect directly without triggering VPN
+                blocks—while keeping all other internet traffic protected inside your quantum-safe tunnel.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">04 // SOVEREIGN BY DESIGN</span>
+              <h3>No Subscriptions. Persistent Local Identity.</h3>
+              <p>
+                Client keys and paired exit-server state persist locally with strict <code>0600</code> permissions
+                and atomic writes. Pair with your own free Oracle Cloud VM or any Ubuntu VPS in seconds—zero vendor
+                accounts, zero logging servers, and Apache-2.0 / MPL-2.0 open source.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- 4-Step Oracle Cloud Always Free "Easy Connect" Guide -->
+        <section id="oracle-easy-connect" class="page-section" aria-labelledby="oracleHeading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow eyebrow-accent">Oracle Cloud Always Free // ₹0/mo</p>
+              <h2 id="oracleHeading" class="section-heading">4-Step Personal Exit Server Setup</h2>
+              <p class="section-sub">
+                GhostShield PQC includes a built-in Ubuntu <code>cloud-init</code> generator so anyone can host a
+                private exit server with 10 TB/month outbound bandwidth at zero monthly cost.
+              </p>
+            </div>
+          </div>
+
+          <div class="os-overview-grid">
+            <a
+              href="https://github.com/phanisrikar231-svg/ghostshield-pqc"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="os-art-panel"
+              aria-label="Inspect GhostShield PQC Oracle Cloud setup generator on GitHub"
+            >
+              <div class="os-art-inner">
+                <img src="./assets/ghostshield-pqc-logo.png" alt="GhostShield PQC quantum shield mark" />
+              </div>
+              <div class="os-art-caption">
+                <span>EASY CONNECT // CLOUD-INIT</span>
+                <span>UDP 51820 &middot; 10 TB/MO FREE</span>
+              </div>
+            </a>
+
+            <ul class="layer-list">
+              <li class="layer-item">
+                <span class="layer-num">01</span>
+                <div>
+                  <h3>Create an Oracle Cloud Always Free Account &amp; Choose Home Region</h3>
+                  <p>
+                    Sign up for Oracle Cloud Always Free and choose your <strong>Home Region</strong> carefully—this
+                    sets the country your VPN traffic exits from, and Oracle does not allow changing your Home Region
+                    later.
+                  </p>
+                </div>
+              </li>
+              <li class="layer-item">
+                <span class="layer-num">02</span>
+                <div>
+                  <h3>Create an Ubuntu VM &amp; Paste the Startup Script</h3>
+                  <p>
+                    Go to <strong>Compute &rarr; Instances &rarr; Create instance</strong>, choose Ubuntu (24.04 LTS)
+                    and an Always Free shape (<code>VM.Standard.A1.Flex</code> or <code>VM.Standard.E2.1.Micro</code>),
+                    expand <strong>Advanced options &rarr; Initialization</strong>, paste the script generated by
+                    GhostShield PQC, and create the instance.
+                  </p>
+                </div>
+              </li>
+              <li class="layer-item">
+                <span class="layer-num">03</span>
+                <div>
+                  <h3>Open UDP Port 51820 in Your VCN Security List</h3>
+                  <p>
+                    Open <strong>Networking &rarr; Virtual Cloud Networks &rarr; [Your VCN] &rarr; [Public Subnet]
+                    &rarr; Security List</strong> and add an <strong>Ingress Rule</strong> for Source CIDR
+                    <code>0.0.0.0/0</code>, IP Protocol <code>UDP</code>, and Destination Port <code>51820</code>
+                    (the Ubuntu VM firewall also allows UDP <code>51820</code> automatically).
+                  </p>
+                </div>
+              </li>
+              <li class="layer-item">
+                <span class="layer-num">04</span>
+                <div>
+                  <h3>Copy Public IP &amp; Paste the <code>pqvpn://</code> Pairing Code</h3>
+                  <p>
+                    Copy your instance's <strong>Public IP address</strong>, view the generated pairing code on the VM
+                    (<code>sudo cat /etc/ghostshield-pqc/pairing.uri</code>), and paste it into GhostShield PQC's
+                    1-click pairing box.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Guardrails: Capacity & Idle Reclamation -->
+          <div class="capability-grid" style="margin-top: 28px;">
+            <article class="capability-card">
+              <span class="capability-idx">TIP // HOST CAPACITY</span>
+              <h3>If Oracle Shows &ldquo;Out of host capacity&rdquo;</h3>
+              <p>
+                Busy regions sometimes run temporarily low on free Arm A1 slots. Switch Availability Domain
+                (<code>AD-1</code> / <code>AD-2</code> / <code>AD-3</code>), lower Arm A1 to <code>1 OCPU / 6 GB RAM</code>,
+                retry later, or select <code>VM.Standard.E2.1.Micro</code> (AMD Micro), which is usually available
+                immediately.
+              </p>
+            </article>
+
+            <article class="capability-card">
+              <span class="capability-idx">GUARDRAIL // IDLE RECLAMATION</span>
+              <h3>Automatic Shield Fallback If Idle Server Stops</h3>
+              <p>
+                Oracle Always Free may stop or reclaim VMs that stay below <strong>20% utilization for 7 consecutive
+                days</strong> or accounts inactive for <strong>30 days</strong>. Even if your server goes offline or is
+                reclaimed, <strong>Shield Mode stays on automatically</strong> so local tracker blocking and encrypted
+                DNS never drop—or you can run the same script on any Ubuntu VPS (e.g., Hetzner Cloud).
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Open Source & Release Callout -->
+        <section class="page-section" aria-label="GhostShield PQC source repository">
+          <div class="callout-bar">
+            <div>
+              <p class="eyebrow eyebrow-accent">Open Source &middot; Apache-2.0 / MPL-2.0</p>
+              <h3>Audit the Pure-Rust Cryptography &amp; Release Builds</h3>
+              <p>
+                Inspect the Tauri v2 desktop source, RustCrypto FIPS 203/204 implementation, 24 automated unit tests,
+                and 3-OS GitHub Actions release workflow directly on GitHub.
+              </p>
+            </div>
+            <div class="btn-row">
+              <a
+                href="https://github.com/phanisrikar231-svg/ghostshield-pqc"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <span>Source Code (GitHub)</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a
+                href="https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/tag/v0.1.0"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <span>Release v0.1.0</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="footer-copy">&copy; <span id="currentYear">2026</span> Ghost Labs &middot; phanisrikar231-svg.github.io</span>
+        <nav class="footer-nav" aria-label="Footer links">
+          <a href="./index.html#latest-releases">Latest Releases</a>
+          <a href="./ghost-canvas.html">Ghost Canvas</a>
+          <a href="./our-vision.html">Our Vision</a>
+          <a href="https://github.com/phanisrikar231-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/phanisrikar231-svg/ghostshield-pqc" target="_blank" rel="noopener noreferrer">GhostShield PQC Repo</a>
+          <a href="https://github.com/phanisrikar231-svg/ghostos" target="_blank" rel="noopener noreferrer">Ghost OS Repo</a>
+          <a href="https://huggingface.co/dframes44" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+          <a href="https://medium.com/@psrikar667" target="_blank" rel="noopener noreferrer">Medium</a>
+          <a href="https://www.linkedin.com/company/144183758/" target="_blank" rel="noopener noreferrer">Ghost Labs LinkedIn</a>
+          <a href="https://www.linkedin.com/in/phani-srikar-a22bb9312/" target="_blank" rel="noopener noreferrer">Founder LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+  </div>
+
+  <div id="copyToast" class="copy-toast" role="status" aria-live="polite" hidden></div>
+  <script src="./releases.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
