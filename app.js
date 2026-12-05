@@ -368,6 +368,38 @@
           body.appendChild(specs);
         }
 
+        if (Array.isArray(item.downloads) && item.downloads.length > 0) {
+          const dlGroup = document.createElement("div");
+          dlGroup.className = "release-os-downloads";
+          dlGroup.setAttribute("aria-label", `${item.name} direct installers`);
+
+          item.downloads.forEach((dl) => {
+            const dlLink = document.createElement("a");
+            dlLink.className = "release-os-link";
+            applyHref(dlLink, resolveReleaseUrl(dl.url));
+
+            const osText = document.createElement("span");
+            osText.textContent = dl.os;
+
+            const dlArrow = document.createElement("span");
+            dlArrow.className = "release-os-arrow";
+            dlArrow.setAttribute("aria-hidden", "true");
+            dlArrow.textContent = "\u2193";
+
+            dlLink.append(osText, dlArrow);
+            dlGroup.appendChild(dlLink);
+          });
+
+          body.appendChild(dlGroup);
+
+          if (item.downloadNote) {
+            const dlNote = document.createElement("p");
+            dlNote.className = "release-download-note";
+            dlNote.textContent = item.downloadNote;
+            body.appendChild(dlNote);
+          }
+        }
+
         const actions = document.createElement("div");
         actions.className = "btn-row release-card-actions";
 

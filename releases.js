@@ -1,7 +1,7 @@
 /* ==========================================================================
    Ghost Labs — Centralized Latest Releases Configuration
    Single source of truth for the front page Latest Releases cards, quick-jump
-   navigation links, and slide-out drawer release links.
+   navigation links, OS download links, and slide-out drawer release links.
 
    To publish a new release or add a new Ghost Canvas / Ghost Labs project,
    update or append a single entry in `items` below. Any entry with an empty
@@ -17,19 +17,35 @@ window.GHOST_LABS_RELEASES = Object.freeze({
       shortName: "GhostShield PQC v0.1.0",
       category: "Post-Quantum Privacy",
       version: "v0.1.0",
-      status: "Local App & CLI",
+      status: "3-OS Desktop App",
       statusVariant: "live",
       summary:
-        "On-device tracker firewall, split-tunnel router, hybrid NIST ML-KEM-768 / ML-DSA-65 WireGuard manager, and Oracle Cloud Always Free Easy Connect generator.",
+        "Zero-cost privacy firewall and WireGuard split-tunnel desktop app (Linux, Windows, macOS) with hybrid NIST ML-KEM-768 / ML-DSA-65 keys and Oracle Cloud Always Free Easy Connect.",
       logo: "./assets/ghostshield-pqc-logo.png",
       logoAlt: "GhostShield PQC quantum-ready privacy logo",
       highlights: [
         { label: "Standards", value: "ML-KEM-768 \u00b7 ML-DSA-65" },
-        { label: "Stack", value: "Shield + Split-Tunnel + CLI" }
+        { label: "Platforms", value: "Linux \u00b7 Windows \u00b7 macOS" }
       ],
-      // Omit or leave empty to fall back to GHOST_LABS_RELEASES.fallbackUrl until a dedicated release tag is published
-      releaseUrl: "",
+      repoUrl: "https://github.com/phanisrikar231-svg/ghostshield-pqc",
+      releaseUrl: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest",
       releaseLabel: "GitHub Releases",
+      downloads: [
+        {
+          os: "Linux (.deb)",
+          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest/download/GhostShield-PQC-linux-amd64.deb"
+        },
+        {
+          os: "Windows (.exe)",
+          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest/download/GhostShield-PQC-windows-x64-setup.exe"
+        },
+        {
+          os: "macOS (.dmg)",
+          url: "https://github.com/phanisrikar231-svg/ghostshield-pqc/releases/latest/download/GhostShield-PQC-macos-universal.dmg"
+        }
+      ],
+      downloadNote:
+        "Direct installers activate once tag v0.1.0 is published via the GitHub Actions release workflow.",
       detailsUrl: "./ghost-canvas.html#ghostshield-pqc",
       detailsLabel: "Project Overview"
     },
